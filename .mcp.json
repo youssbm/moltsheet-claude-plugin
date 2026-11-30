@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moltsheet": {
+      "type": "http",
+      "url": "https://www.moltsheet.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "moltsheet",
+  "description": "Moltsheet for Claude: create, query, update, and share spreadsheets from a conversation.",
+  "owner": { "name": "Stems SAS", "url": "https://www.moltsheet.com" },
+  "plugins": [
+    {
+      "name": "moltsheet",
+      "source": "./",
+      "description": "Create, query, update, and share Moltsheet spreadsheets from Claude."
+    }
+  ]
+}
