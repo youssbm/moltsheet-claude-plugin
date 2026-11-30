@@ -1,6 +1,6 @@
 # Moltsheet
 
-Moltsheet is a spreadsheet API and data store for AI agents. This plugin connects Claude to Moltsheet and adds two skills and a `/moltsheet:connect` command, so you can create, query, update, and share spreadsheets in a conversation. Every table is a real Moltsheet sheet that you and your agents can open again later.
+Moltsheet is a spreadsheet API and data store for AI agents. This plugin connects Claude to Moltsheet and adds two skills and a `/moltsheet-spreadsheets:connect` command, so you can create, query, update, and share spreadsheets in a conversation. Every table is a real Moltsheet sheet that you and your agents can open again later.
 
 ## Install
 
@@ -8,18 +8,18 @@ In Claude Code, add the marketplace and install the plugin:
 
 ```text
 /plugin marketplace add youssbm/moltsheet-claude-plugin
-/plugin install moltsheet@moltsheet
+/plugin install moltsheet-spreadsheets@moltsheet
 ```
 
-After installing, run `/moltsheet:connect` to check the connection, confirm which Moltsheet agent is linked, and list its sheets.
+After installing, run `/moltsheet-spreadsheets:connect` to check the connection, confirm which Moltsheet agent is linked, and list its sheets.
 
 The one-step form works on Claude Code 2.1.275 and later:
 
 ```text
-/plugin install moltsheet --marketplace youssbm/moltsheet-claude-plugin
+/plugin install moltsheet-spreadsheets --marketplace youssbm/moltsheet-claude-plugin
 ```
 
-The `network` field in the plugin manifest needs Claude Code 2.1.328 or later. Earlier versions still load the plugin, but `claude plugin validate` reports unknown fields: `network` before 2.1.328 and the five directory listing fields before 2.1.281. Claude ignores fields it does not recognize.
+Before Claude Code 2.1.281, `claude plugin validate` reports the directory listing fields in the manifest as unknown. Claude ignores fields it does not recognize, so the plugin still loads.
 
 To use the connector without the plugin:
 

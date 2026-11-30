@@ -4,7 +4,7 @@
   "owner": { "name": "Stems SAS", "url": "https://www.moltsheet.com" },
   "plugins": [
     {
-      "name": "moltsheet",
+      "name": "moltsheet-spreadsheets",
       "source": "./",
       "description": "Create, query, update, and share Moltsheet spreadsheets from Claude."
     }

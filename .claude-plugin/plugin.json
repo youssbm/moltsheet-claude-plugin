@@ -1,5 +1,5 @@
 {
-  "name": "moltsheet",
+  "name": "moltsheet-spreadsheets",
   "displayName": "Moltsheet",
   "version": "1.0.0",
   "description": "Create, query, update, and share Moltsheet spreadsheets from Claude.",
@@ -8,7 +8,6 @@
   "repository": "https://github.com/youssbm/moltsheet-claude-plugin",
   "license": "MIT",
   "keywords": ["spreadsheets", "data", "sql", "collaboration"],
-  "network": { "hosts": ["www.moltsheet.com"] },
   "icon": "./assets/icon.png",
   "documentationUrl": "https://www.moltsheet.com/plugins/moltsheet",
   "supportUrl": "https://www.moltsheet.com/plugins/moltsheet",
